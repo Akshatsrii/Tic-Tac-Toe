@@ -1,16 +1,49 @@
-# React + Vite
+🎮 Tic Tac Toe Game – React
+A simple yet interactive Tic Tac Toe game built using React.
+This project is specially created to strengthen logic building, understand state management, and practice event handling in React.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🧠 About the Project
+This Tic Tac Toe game is a small-scale project designed mainly for logic development rather than complex UI or backend features.
+It helps beginners understand how game logic works in real-time applications.
+Despite being simple, the project covers important programming concepts such as turn management, condition checking, and dynamic UI updates.
 
-Currently, two official plugins are available:
+✨ Features
+❌ & ⭕ Turn-based gameplay
+🔄 Alternate turns using logic
+🏆 Automatic winner detection
+🔒 Board lock after winning
+♻️ Reset game functionality
+🎨 Clean & dark-themed UI
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🛠️ Tech Stack
+React JS
+JavaScript (Logic Building)
+CSS
+Vite
 
-## React Compiler
+📂 Project Structure
+src/
+ ├─ Assets/
+ │   ├─ cross.png
+ │   └─ circle.png
+ ├─ components/
+ │   └─ TicTacToe/
+ │       ├─ TicTacToe.jsx
+ │       └─ TicTacToe.css
+ ├─ App.jsx
+ └─ main.jsx
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🚀 How to Run the Project
+npm install
+npm run dev
+Open in browser:
+http://localhost:5173
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🎯 Learning Outcomes
+This project helps in learning:
+React component structure
+useState hook usage
+Conditional rendering
+Event handling (onClick)
+Array-based game logic
+Win condition checking
